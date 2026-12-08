@@ -1,0 +1,16 @@
+D:\Workspace\Test-Workspace\MiniBankingSystem\MiniBankingSystem\bin\Debug\net11.0\MiniBankingSystem.exe
+D:\Workspace\Test-Workspace\MiniBankingSystem\MiniBankingSystem\bin\Debug\net11.0\MiniBankingSystem.deps.json
+D:\Workspace\Test-Workspace\MiniBankingSystem\MiniBankingSystem\bin\Debug\net11.0\MiniBankingSystem.runtimeconfig.json
+D:\Workspace\Test-Workspace\MiniBankingSystem\MiniBankingSystem\bin\Debug\net11.0\MiniBankingSystem.runtimeconfig.dev.json
+D:\Workspace\Test-Workspace\MiniBankingSystem\MiniBankingSystem\bin\Debug\net11.0\MiniBankingSystem.dll
+D:\Workspace\Test-Workspace\MiniBankingSystem\MiniBankingSystem\bin\Debug\net11.0\MiniBankingSystem.pdb
+D:\Workspace\Test-Workspace\MiniBankingSystem\MiniBankingSystem\obj\Debug\net11.0\MiniBankingSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\Workspace\Test-Workspace\MiniBankingSystem\MiniBankingSystem\obj\Debug\net11.0\MiniBankingSystem.AssemblyInfoInputs.cache
+D:\Workspace\Test-Workspace\MiniBankingSystem\MiniBankingSystem\obj\Debug\net11.0\MiniBankingSystem.AssemblyInfo.cs
+D:\Workspace\Test-Workspace\MiniBankingSystem\MiniBankingSystem\obj\Debug\net11.0\MiniBankingSystem.csproj.CoreCompileInputs.cache
+D:\Workspace\Test-Workspace\MiniBankingSystem\MiniBankingSystem\obj\Debug\net11.0\MiniBankingSystem.dll
+D:\Workspace\Test-Workspace\MiniBankingSystem\MiniBankingSystem\obj\Debug\net11.0\refint\MiniBankingSystem.dll
+D:\Workspace\Test-Workspace\MiniBankingSystem\MiniBankingSystem\obj\Debug\net11.0\MiniBankingSystem.pdb
+D:\Workspace\Test-Workspace\MiniBankingSystem\MiniBankingSystem\obj\Debug\net11.0\MiniBankingSystem.genruntimeconfig.cache
+D:\Workspace\Test-Workspace\MiniBankingSystem\MiniBankingSystem\obj\Debug\net11.0\ref\MiniBankingSystem.dll
+D:\Workspace\Test-Workspace\MiniBankingSystem\MiniBankingSystem\obj\Debug\net11.0\MiniBank.9BEAC839.Up2Date

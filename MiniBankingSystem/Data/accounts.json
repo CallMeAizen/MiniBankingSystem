@@ -1,0 +1,18 @@
+[
+  {
+    "AccountType": "Savings",
+    "AccountNumber": "1001",
+    "Owner": "Mahmoud",
+    "Balance": 2000,
+    "InterestRate": 5,
+    "OverdraftLimit": 0,
+    "Transactions": [
+      {
+        "Type": "Deposit",
+        "Amount": 500,
+        "BalanceAfter": 2000,
+        "Date": "2026-12-08T15:18:38.6493673+02:00"
+      }
+    ]
+  }
+]
